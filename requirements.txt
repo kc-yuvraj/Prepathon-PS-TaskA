@@ -1,0 +1,7 @@
+torch
+numpy
+opencv-contrib-python-headless
+scikit-image
+einops
+matplotlib
+jupyter
